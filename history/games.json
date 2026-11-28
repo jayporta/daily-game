@@ -1839,5 +1839,24 @@
     "dislikes": 0,
     "dislikeReasons": {},
     "popularityScore": 0
+  },
+  {
+    "date": "2026-11-28",
+    "status": "published",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "slug": "2026-11-28-glowseed-trail",
+    "genre": "endless-runner",
+    "theme": "A tiny moss-tuft mossling auto-runs a twilight marsh trail, gathering glowing seeds to push back a creeping wall of shadow called the Hush, aiming for the Dawn Gate at the end of three hand-tuned trails.",
+    "mechanics": [
+      "The mossling runs forward automatically at a steady pace while the camera follows",
+      "Jump with Space/tap; press again while airborne for a mid-air air-hop",
+      "Collect glowseeds to score points and shove the advancing Hush backward",
+      "Brambles slow the mossling on contact and let the Hush gain ground",
+      "Reach the Dawn Gate at the end of each of three trails to win the run"
+    ],
+    "title": "Glowseed Trail",
+    "attempts": 1,
+    "canvasDrawn": true,
+    "quotaAffected": true
   }
 ]

@@ -1,26 +1,22 @@
 {
-  "date": "2026-11-27",
-  "slug": "2026-11-27-bubble-drift",
-  "path": "games/archive/2026-11-27-bubble-drift/game.html",
-  "promptPath": "games/archive/2026-11-27-bubble-drift/prompt.txt",
-  "title": "Bubble Drift",
-  "genre": "tower-defense",
-  "genreLabel": "Tower Defense",
-  "model": "nvidia/nemotron-3.5-super-vl:free",
-  "generatedAt": "2026-11-27T20:01:24.318Z",
-  "expiresAt": "2026-11-28T19:00:00.000Z",
+  "date": "2026-11-28",
+  "slug": "2026-11-28-glowseed-trail",
+  "path": "games/archive/2026-11-28-glowseed-trail/game.html",
+  "promptPath": "games/archive/2026-11-28-glowseed-trail/prompt.txt",
+  "title": "Glowseed Trail",
+  "genre": "endless-runner",
+  "genreLabel": "Endless Runner",
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "generatedAt": "2026-11-28T20:01:15.143Z",
+  "expiresAt": "2026-11-29T19:00:00.000Z",
   "controls": [
     {
-      "action": "Place or select a bubble turret",
-      "key": "Click or tap an empty grid tile beside t"
+      "action": "Jump; press again while airborne to air-",
+      "key": "Space / ArrowUp / W / Click / Tap"
     },
     {
-      "action": "Upgrade the selected turret",
-      "key": "Click or tap the Upgrade button"
-    },
-    {
-      "action": "Start the next wave",
-      "key": "Click or tap the Start Wave button"
+      "action": "Begin the run, advance to the next trail",
+      "key": "Click / Tap / Space"
     }
   ]
 }

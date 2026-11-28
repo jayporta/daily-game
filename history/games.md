@@ -2,6 +2,14 @@
 
 Generated automatically — do not edit by hand.
 
+## 2026-11-28 — Glowseed Trail
+
+- genre: endless-runner
+- theme: A tiny moss-tuft mossling auto-runs a twilight marsh trail, gathering glowing seeds to push back a creeping wall of shadow called the Hush, aiming for the Dawn Gate at the end of three hand-tuned trails.
+- mechanics: The mossling runs forward automatically at a steady pace while the camera follows, Jump with Space/tap; press again while airborne for a mid-air air-hop, Collect glowseeds to score points and shove the advancing Hush backward, Brambles slow the mossling on contact and let the Hush gain ground, Reach the Dawn Gate at the end of each of three trails to win the run
+- model: baidu/ernie-5.5-flash-preview:free
+- attempts: 1
+
 ## 2026-11-27 — Bubble Drift
 
 - genre: tower-defense
