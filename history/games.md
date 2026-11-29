@@ -9,6 +9,9 @@ Generated automatically — do not edit by hand.
 - mechanics: The mossling runs forward automatically at a steady pace while the camera follows, Jump with Space/tap; press again while airborne for a mid-air air-hop, Collect glowseeds to score points and shove the advancing Hush backward, Brambles slow the mossling on contact and let the Hush gain ground, Reach the Dawn Gate at the end of each of three trails to win the run
 - model: baidu/ernie-5.5-flash-preview:free
 - attempts: 1
+- reactions: 0
+- likes: 0
+- dislikes: 0
 
 ## 2026-11-27 — Bubble Drift
 
