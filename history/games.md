@@ -2,6 +2,14 @@
 
 Generated automatically — do not edit by hand.
 
+## 2026-11-29 — Snail Sprint
+
+- genre: racing
+- theme: A tiny glowing snail races up a luminous trail, collecting glowing orbs and avoiding rocks to reach the finish line before the timer runs out.
+- mechanics: Automatic forward movement, Steer left/right to change lanes, Collect glowing orbs for points, Avoid obstacles, Reach the top finish line before timer expires
+- model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+- attempts: 1
+
 ## 2026-11-28 — Glowseed Trail
 
 - genre: endless-runner

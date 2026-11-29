@@ -1,0 +1,176 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Security-Policy" content="connect-src https://o4512003238199296.ingest.us.sentry.io">
+<meta charset="utf-8">
+<title>Snail Sprint</title>
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#001;}
+canvas{display:block;width:100%;height:100%;}
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<script>
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+
+function resize(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+window.addEventListener('resize',resize);
+resize();
+
+const lanes = 3;
+const laneHeight = canvas.height / lanes;
+const laneY = [0, laneHeight, 2*laneHeight];
+
+const snail = {
+    x: canvas.width/2,
+    y: laneY[1],
+    radius: 12,
+    lane: 1,
+    speed: 2
+};
+
+let obstacles = [];
+let collectibles = [];
+let score = 0;
+let timer = 60;
+let gameRunning = true;
+
+function spawnObstacle(){
+    const lane = Math.floor(Math.random()*lanes);
+    const x = Math.random()*canvas.width;
+    const y = -30;
+    const height = 30;
+    obstacles.push({x, lane, y, height});
+}
+function spawnCollectible(){
+    const lane = Math.floor(Math.random()*lanes);
+    const x = Math.random()*canvas.width;
+    const y = -20;
+    const radius = 8;
+    collectibles.push({x, lane, y, radius});
+}
+
+function update(){
+    if(!gameRunning) return;
+    snail.y -= snail.speed;
+    if(snail.y - snail.radius <= 0){
+        gameRunning = false;
+        alert('You win!');
+    }
+    for(let i=obstacles.length-1;i>=0;i--){
+        const obs = obstacles[i];
+        obs.y += 3;
+        const dist = Math.abs(snail.y - obs.y);
+        if(obs.lane===snail.lane && dist < snail.radius + obs.height/2){
+            gameRunning = false;
+            alert('Game over');
+        }
+        if(obs.y - obs.height > canvas.height) obstacles.splice(i,1);
+    }
+    for(let i=collectibles.length-1;i>=0;i--){
+        const col = collectibles[i];
+        col.y += 2;
+        const d = Math.hypot(snail.x - col.x, snail.y - col.y);
+        if(d < snail.radius + col.radius){
+            score++;
+            collectibles.splice(i,1);
+        }
+        if(col.y - col.radius > canvas.height) collectibles.splice(i,1);
+    }
+    timer -= 1/60;
+    if(timer <= 0){
+        gameRunning = false;
+        alert('Time\'s up! Game over');
+    }
+}
+
+function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = '#222';
+    for(let i=0;i<lanes;i++){
+        ctx.fillRect(0, laneY[i], canvas.width, laneHeight);
+    }
+    ctx.fillStyle = '#0f0';
+    ctx.beginPath();
+    ctx.arc(snail.x, snail.y, snail.radius, 0, Math.PI*2);
+    ctx.fill();
+    ctx.fillStyle = '#a00';
+    for(const obs of obstacles){
+        ctx.fillRect(obs.x, obs.y, 20, obs.height);
+    }
+    ctx.fillStyle = '#0ff';
+    for(const col of collectibles){
+        ctx.beginPath();
+        ctx.arc(col.x, col.y, col.radius, 0, Math.PI*2);
+        ctx.fill();
+    }
+    ctx.fillStyle = '#fff';
+    ctx.font = '16px sans-serif';
+    ctx.fillText('Score: '+score, 10, 20);
+    ctx.fillText('Time: '+Math.max(0,Math.floor(timer))+'s', 10, 40);
+}
+
+function loop(){
+    update();
+    draw();
+    requestAnimationFrame(loop);
+}
+loop();
+
+window.addEventListener('keydown', e=>{
+    if(e.key==='ArrowLeft'){
+        if(snail.lane>0) snail.lane--;
+    } else if(e.key==='ArrowRight'){
+        if(snail.lane<lanes-1) snail.lane++;
+    }
+});
+</script>
+</body>
+</html>
+<!-- Error reporting appended by publish.ts — not model-authored. -->
+<script>
+(function () {
+  var ENDPOINT = "https://o4512003238199296.ingest.us.sentry.io/api/4512003246194688/envelope/?sentry_key=536c04a3fdaba8575a4e05b9f4f930a0&sentry_version=7";
+  var SLUG = "2026-11-29-snail-sprint";
+  var RELEASE = "d4d393a60eecddf073c3a839aada4faa6b2c90fe";
+
+  function eventId() {
+    var id = '';
+    for (var i = 0; i < 32; i += 1) id += Math.floor(Math.random() * 16).toString(16);
+    return id;
+  }
+
+  function report(value, extra) {
+    try {
+      var id = eventId();
+      // Sentry's envelope format: envelope header, item header, payload,
+      // one per line.
+      var body =
+        JSON.stringify({ event_id: id, sent_at: new Date().toISOString() }) + '\n' +
+        JSON.stringify({ type: 'event' }) + '\n' +
+        JSON.stringify({
+          event_id: id,
+          timestamp: Date.now() / 1000,
+          platform: 'javascript',
+          level: 'error',
+          release: RELEASE,
+          tags: { slug: SLUG },
+          exception: { values: [{ type: 'Error', value: String(value).slice(0, 500) }] },
+          extra: extra
+        });
+      // No Content-Type: it keeps the request CORS-simple, so a dying page
+      // is not waiting on a preflight. keepalive lets it outlive the frame.
+      fetch(ENDPOINT, { method: 'POST', body: body, keepalive: true, mode: 'cors' });
+    } catch (e) {}
+  }
+
+  window.addEventListener('error', function (event) {
+    report(event.message, { source: String(event.filename), line: event.lineno });
+  });
+  window.addEventListener('unhandledrejection', function (event) {
+    report(event.reason, { kind: 'unhandledrejection' });
+  });
+})();
+</script>
