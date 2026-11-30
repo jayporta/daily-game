@@ -9,6 +9,9 @@ Generated automatically — do not edit by hand.
 - mechanics: Automatic forward movement, Steer left/right to change lanes, Collect glowing orbs for points, Avoid obstacles, Reach the top finish line before timer expires
 - model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 - attempts: 1
+- reactions: 0
+- likes: 0
+- dislikes: 0
 
 ## 2026-11-28 — Glowseed Trail
 
