@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-29",
-  "slug": "2026-11-29-snail-sprint",
-  "path": "games/archive/2026-11-29-snail-sprint/game.html",
-  "promptPath": "games/archive/2026-11-29-snail-sprint/prompt.txt",
-  "title": "Snail Sprint",
-  "genre": "racing",
-  "genreLabel": "Racing",
-  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-  "generatedAt": "2026-11-29T20:01:36.387Z",
-  "expiresAt": "2026-11-30T19:00:00.000Z",
+  "date": "2026-11-30",
+  "slug": "2026-11-30-pulse-of-the-deep",
+  "path": "games/archive/2026-11-30-pulse-of-the-deep/game.html",
+  "promptPath": "games/archive/2026-11-30-pulse-of-the-deep/prompt.txt",
+  "title": "Pulse of the Deep",
+  "genre": "rhythm",
+  "genreLabel": "Rhythm",
+  "model": "recursive/flint-v1.0:free",
+  "generatedAt": "2026-11-30T20:01:44.044Z",
+  "expiresAt": "2026-12-01T19:00:00.000Z",
   "controls": [
     {
-      "action": "steer left",
-      "key": "ArrowLeft"
+      "action": "Hit the glowing pulse with the beat",
+      "key": "Space"
     },
     {
-      "action": "steer right",
-      "key": "ArrowRight"
+      "action": "Hit the glowing pulse with the beat",
+      "key": "Tap or Click"
     }
   ]
 }

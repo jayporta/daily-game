@@ -1,27 +1,27 @@
 {
   "genreCounts": {
-    "maze-adventure": 3,
-    "physics-sandbox": 2,
-    "growth-sim": 2,
-    "puzzle": 2,
-    "platformer": 2,
-    "tower-defense": 2,
-    "tile-matching": 2,
-    "endless-runner": 2,
-    "rhythm": 2,
-    "racing": 2
+    "maze-adventure": 4,
+    "physics-sandbox": 4,
+    "growth-sim": 5,
+    "puzzle": 4,
+    "platformer": 3,
+    "tower-defense": 3,
+    "tile-matching": 3,
+    "endless-runner": 3,
+    "rhythm": 3,
+    "racing": 3
   },
   "genreLastUsed": {
-    "maze-adventure": "2026-09-25",
-    "physics-sandbox": "2026-09-20",
-    "growth-sim": "2026-09-21",
-    "puzzle": "2026-09-18",
-    "platformer": "2026-09-23",
-    "tower-defense": "2026-09-24",
-    "tile-matching": "2026-09-26",
-    "endless-runner": "2026-09-27",
-    "rhythm": "2026-09-29",
-    "racing": "2026-09-30"
+    "maze-adventure": "2026-10-08",
+    "physics-sandbox": "2026-10-16",
+    "growth-sim": "2026-10-15",
+    "puzzle": "2026-10-14",
+    "platformer": "2026-10-05",
+    "tower-defense": "2026-10-07",
+    "tile-matching": "2026-10-10",
+    "endless-runner": "2026-10-11",
+    "rhythm": "2026-10-12",
+    "racing": "2026-10-13"
   },
   "popularityLeaderboard": [
     {

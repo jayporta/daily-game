@@ -1,0 +1,21 @@
+{
+  "title": "Pulse of the Deep",
+  "genre": "rhythm",
+  "theme": "A tiny lantern-jelly pulses through a dark abyssal sea to the beat of the drifting currents.",
+  "mechanics": [
+    "Beat-driven pulse rings expand from the lantern-jelly to a target mark",
+    "Press Space or tap/click when the pulse reaches the target within the timing window",
+    "BPM rises as the beat sequence progresses",
+    "Hit all pulses in the sequence to wake the deep"
+  ],
+  "controls": [
+    {
+      "action": "Hit the glowing pulse with the beat",
+      "key": "Space"
+    },
+    {
+      "action": "Hit the glowing pulse with the beat",
+      "key": "Tap or Click"
+    }
+  ]
+}

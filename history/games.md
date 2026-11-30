@@ -2,6 +2,14 @@
 
 Generated automatically — do not edit by hand.
 
+## 2026-11-30 — Pulse of the Deep
+
+- genre: rhythm
+- theme: A tiny lantern-jelly pulses through a dark abyssal sea to the beat of the drifting currents.
+- mechanics: Beat-driven pulse rings expand from the lantern-jelly to a target mark, Press Space or tap/click when the pulse reaches the target within the timing window, BPM rises as the beat sequence progresses, Hit all pulses in the sequence to wake the deep
+- model: recursive/flint-v1.0:free
+- attempts: 3
+
 ## 2026-11-29 — Snail Sprint
 
 - genre: racing
@@ -9,9 +17,10 @@ Generated automatically — do not edit by hand.
 - mechanics: Automatic forward movement, Steer left/right to change lanes, Collect glowing orbs for points, Avoid obstacles, Reach the top finish line before timer expires
 - model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 - attempts: 1
-- reactions: 0
+- reactions: -1
 - likes: 0
-- dislikes: 0
+- dislikes: 1
+- disliked for: no-load: 1, gameplay-broken: 1, goal-unclear: 1, controls-unclear: 1
 
 ## 2026-11-28 — Glowseed Trail
 
@@ -490,183 +499,6 @@ Generated automatically — do not edit by hand.
 - mechanics: Swap adjacent lanterns to match colors, Clear matched sets and apply gravity, Win by clearing all lanterns within the move limit
 - model: cohere/north-mini-code:free
 - attempts: 4
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-16 — Block Stacker & Launcher
-
-- genre: physics-sandbox
-- theme: A whimsical forest where a gentle tree spirit stacks floating logs and launches a seed to bloom a flower.
-- mechanics: Stack blocks without toppling, Launch seed to hit target, Win by hitting target with stable stack
-- model: cohere/north-mini-code:free
-- attempts: 4
-- reactions: -1
-- likes: 0
-- dislikes: 1
-- disliked for: goal-unclear: 1
-
-## 2026-10-15 — Bloomtopia
-
-- genre: growth-sim
-- theme: A cheerful blob creature tends a floating garden island, planting seeds that blossom into glowing flowers under drifting sunlight and water droplets.
-- mechanics: Move the blob with arrow keys to navigate the garden., Press 'P' to plant a seed on the tile you occupy; seeds need sunlight and water to grow into flowers.
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 1
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-14 — Mystic Crystal Match
-
-- genre: puzzle
-- theme: A mystical garden of glowing crystal orbs, each holding a unique ancient symbol.
-- mechanics: Match pairs of identical symbols by revealing cards, Flip cards with a click to reveal their symbol, Clear the board by matching all pairs
-- model: cohere/north-mini-code:free
-- attempts: 5
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-13 — Turtle Turbo Rush
-
-- genre: racing
-- theme: A speedy turtle races across a colorful desert track, dodging cacti and collecting turbo boosts to reach the finish line.
-- mechanics: Auto-forward movement with constant speed, Steer left/right to avoid obstacles, Collect boost icons for temporary speed increase, Reach the finish line before the timer runs out
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 6
-- reactions: -1
-- likes: 0
-- dislikes: 1
-- disliked for: gameplay-broken: 1, goal-unclear: 1, controls-unclear: 1
-
-## 2026-10-12 — Beat Bounce
-
-- genre: rhythm
-- theme: A cheerful jelly creature bounces on a musical platform, tapping glowing orbs as they roll in time with the beat.
-- mechanics: Orbs travel from right to left across four lanes, Press the corresponding arrow key when an orb reaches the hit line to score, Missing an orb or pressing the wrong key adds a miss, Game ends after 5 misses
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 1
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-11 — Echoes of the Deep Grove
-
-- genre: endless-runner
-- theme: A gentle woodland spirit drifts through an ever-scrolling grove, weaving between ancient trees and gathering glowing pollen to keep the forest alive.
-- mechanics: Drift forward through a scrolling forest, Shift left/right to dodge trees, Collect glowing pollen to charge the forest's light, Survive as long as possible before the grove fades
-- model: poolside/laguna-s-2.1:free
-- attempts: 1
-- reactions: -1
-- likes: 0
-- dislikes: 1
-- disliked for: gameplay-broken: 1
-
-## 2026-10-10 — Mystic Caps Match
-
-- genre: tile-matching
-- theme: A whimsical forest of glowing mushroom caps awaits, each cap pulsed with magic light. The caps shift and merge when matched, revealing hidden patterns.
-- mechanics: Swap adjacent caps to match three or more of the same type, Clear matched caps to score points, Special spore caps cause chain reactions when matched, Goal: Clear 50 caps within 30 moves to win
-- model: cohere/north-mini-code:free
-- attempts: 5
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-09 — generation failed, previous game kept
-
-- model: poolside/laguna-s-2.1:free
-- attempts: 6
-- attempt 1 (poolside/laguna-s-2.1:free): could not extract bundle — missing-meta-block
-- attempt 2 (nvidia/nemotron-3-super-120b-a12b:free): smoke test failed — uncaught JS error: Assignment to constant variable.
-- attempt 3 (dots-studio/dots-3-note-preview:free): generation call failed — OpenRouter stream carried no content
-- attempt 4 (nvidia/nemotron-3-ultra-550b-a55b:free): could not extract bundle — missing-meta-block
-- attempt 5 (nvidia/nemotron-3.5-lightning:free): could not extract bundle — invalid-json-meta (response truncated at the output cap)
-- attempt 6 (cohere/north-mini-code:free): generation call failed — OpenRouter stream carried no content
-
-## 2026-10-08 — Glowfire Maze
-
-- genre: maze-adventure
-- theme: A curious firefly seeks lost starlight fragments in a magical cavern maze, navigating shifting walls to find the exit.
-- mechanics: Navigate a shifting maze to reach an exit, Collect keys scattered through the maze, Avoid being trapped by moving walls
-- model: cohere/north-mini-code:free
-- attempts: 6
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-07 — Plant Guard
-
-- genre: tower-defense
-- theme: A magical garden where glowing flower towers defend against shadowy blight
-- mechanics: Place flower towers along a path to block invading shadows, Upgrade towers to increase power, Prevent shadows from reaching the core
-- model: cohere/north-mini-code:free
-- attempts: 4
-- reactions: -1
-- likes: 0
-- dislikes: 1
-- disliked for: goal-unclear: 1, controls-unclear: 1
-
-## 2026-10-06 — generation failed, previous game kept
-
-- model: nvidia/nemotron-3.5-lightning:free
-- attempts: 2
-- attempt 2 (nvidia/nemotron-3.5-lightning:free): published as 2026-10-06-chroma-guard, then withdrawn by hand — its script was only a placeholder comment
-- attempt 2 (nvidia/nemotron-3.5-lightning:free): regenerated as 2026-10-06-shape-defender, then withdrawn by hand — its script was again only a placeholder comment
-
-## 2026-10-05 — Skybot Island Hopper
-
-- genre: platformer
-- theme: A small robot explorer jumps between floating islands in the sky, collecting energy crystals to power its portal home.
-- mechanics: Jump between platforms, Avoid falling off the screen, Collect energy crystals, Reach the portal to complete the level
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 4
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-04 — Sprout Collector
-
-- genre: growth-sim
-- theme: A tiny seedling gathers falling droplets of water and sunlight to grow into a flourishing plant.
-- mechanics: Collect falling water droplets, Collect falling sunlight droplets, Grow your plant by collecting resources, Reach the target size to win
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 2
-- reactions: -2
-- likes: 0
-- dislikes: 2
-- disliked for: gameplay-broken: 2, missing-art: 1, goal-unclear: 2, controls-unclear: 1
-
-## 2026-10-03 — Block Stacker
-
-- genre: physics-sandbox
-- theme: A whimsical sky canyon where floating blocks await your engineering
-- mechanics: Stack objects without toppling them, Launch a projectile to hit a target
-- model: cohere/north-mini-code:free
-- attempts: 3
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-02 — Sprout Sim
-
-- genre: growth-sim
-- theme: A tiny seedling gathers falling droplets of water and sunlight to grow into a flourishing plant.
-- mechanics: Collect falling water and sunlight droplets, Manage water and sunlight resources, Grow your plant by spending resources, Reach the target growth level to win
-- model: nvidia/nemotron-3-super-120b-a12b:free
-- attempts: 1
-- reactions: 0
-- likes: 0
-- dislikes: 0
-
-## 2026-10-01 — Lumina Drift
-
-- genre: puzzle
-- theme: A small floating orb of light navigates a grid of fading tiles to reach a radiant beacon, collecting glowing orbs to restore color.
-- mechanics: Navigate a grid of tiles that dim over time, Collect glowing orbs to restore color and extend time, Reach the radiant beacon to complete each level, Plan moves carefully as tiles fade permanently
-- model: poolside/laguna-s-2.1:free
-- attempts: 5
 - reactions: 0
 - likes: 0
 - dislikes: 0
